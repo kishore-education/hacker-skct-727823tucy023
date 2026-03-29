@@ -1,0 +1,39 @@
+SUBMISSION FORM - HACKER PROJECT
+
+Name: S Kishore
+Roll Number: 727823tucy023
+Project Name: metadata_extractor
+Project Category: Metadata Analysis & Extraction
+Institution: SKCT
+
+GitHub Repository URL: https://github.com/[username]/hacker-skct-727823tucy023
+
+Total Commits: 7 (minimum)
+Commits Spread Across: 3+ different days
+
+Tools Used:
+- Python 3.8+
+- Kali Linux
+- Metasploitable2
+- VirtualBox/VMware
+- Jupyter Notebook
+- Git
+
+Project Summary:
+Metadata Extractor is a Python-based security analysis tool that extracts and analyzes 
+file and directory metadata for forensic analysis, timestamp investigation, and 
+system introspection in controlled lab environments.
+
+Lab Pipeline Status: Complete
+- Stage 1 (Setup): setup_lab.py
+- Stage 2 (Execution): run_tool.py
+- Stage 3 (Analysis): analyze_results.py
+
+MLflow/Lab Run Details:
+Project: SKCT_727823tucy023_metadata_extractor
+Pipeline: pipeline_727823tucy023.yml
+Test Cases: 3 (all documented with different outputs)
+
+Additional Notes:
+All testing was performed on isolated VirtualBox instances running Kali Linux and 
+Metasploitable2. No production or unauthorized systems were accessed.

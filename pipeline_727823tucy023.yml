@@ -1,0 +1,50 @@
+project_name: SKCT_727823tucy023_metadata_extractor
+student_name: S Kishore
+roll_number: 727823tucy023
+version: 1.0
+created_date: 2026-03-28
+
+stages:
+  - name: setup_stage
+    description: Initialize lab environment and dependencies
+    script: setup_lab.py
+    timeout: 300
+    required_output:
+      - Lab setup completed successfully
+
+  - name: execution_stage
+    description: Run metadata extractor tool on test cases
+    script: run_tool.py
+    dependencies:
+      - setup_stage
+    timeout: 600
+    required_output:
+      - Tool execution completed
+
+  - name: analysis_stage
+    description: Analyze results and generate reports
+    script: analyze_results.py
+    dependencies:
+      - execution_stage
+    timeout: 300
+    required_output:
+      - Analysis completed
+
+output_directory: logs
+log_file: pipeline_execution.log
+
+test_cases:
+  - test_id: TC001
+    name: Test Case 1 - Current Directory
+    description: Extract metadata from current directory
+    expected_result: PASS
+
+  - test_id: TC002
+    name: Test Case 2 - Code Directory
+    description: Extract metadata from code directory
+    expected_result: PASS
+
+  - test_id: TC003
+    name: Test Case 3 - Single File
+    description: Extract metadata from single Python file
+    expected_result: PASS

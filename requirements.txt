@@ -1,0 +1,6 @@
+pathlib2>=2.3.5
+Pillow>=9.0.0
+exifread>=2.3.2
+notebook>=6.4.12
+ipython>=7.30.0
+jupyter>=1.0.0

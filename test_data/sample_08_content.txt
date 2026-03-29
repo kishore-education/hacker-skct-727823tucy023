@@ -1,0 +1,10 @@
+This is a test file with some content.
+Line 2: Additional test content
+Line 3: More metadata extraction data
+Line 4: Test case 2 - batch processing
+Line 5: Multiple files with different sizes
+Line 6: Generate diverse metadata outputs
+Line 7: Ensure all test cases show different results
+Line 8: No two test outputs may be identical
+Line 9: This file demonstrates test variety
+Line 10: End of test file content

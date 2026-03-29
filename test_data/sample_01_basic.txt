@@ -1,0 +1,16 @@
+Sample Text File for Metadata Extraction Test
+Generated: 2026-03-29
+Project: SKCT_727823tucy023_metadata_extractor
+Student: S Kishore
+Roll Number: 727823tucy023
+
+This file is used for Test Case 1: Basic Single File Metadata Extraction.
+The metadata extractor will extract the following information:
+- File size
+- Created timestamp
+- Modified timestamp
+- Accessed timestamp
+- File extension
+- File path
+
+This demonstrates the tool's capability to extract metadata from simple text files.
